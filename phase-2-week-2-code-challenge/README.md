@@ -7,4 +7,6 @@ The code is a code compilation for an make shift limited AI bot with limited fun
 3. JSX
 4. CSS
 5. JSON
-6. 
+
+# Author
+ Morris Thiong'o
