@@ -17,7 +17,7 @@ function BotCard({ bot, onClick, onDelete }) {
           onDelete(bot);
         }}
       >
-        ❌
+        
       </button>
     </div>
   );

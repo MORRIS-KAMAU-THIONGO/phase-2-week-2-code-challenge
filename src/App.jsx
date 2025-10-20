@@ -41,7 +41,7 @@ function App() {
 
   return (
     <div className="App">
-      <h1>🤖 Bot Battlr</h1>
+      <h1>Bot Battlr</h1>
       <YourBotArmy army={army} onRelease={handleRelease} onDelete={handleDelete} />
       <BotCollection bots={bots} onEnlist={handleEnlist} onDelete={handleDelete} />
     </div>
