@@ -1,0 +1,12 @@
+.bot-collection {
+  margin: 20px;
+  padding: 10px;
+  border-top: 2px solid #ccc;
+}
+
+.bot-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+}
