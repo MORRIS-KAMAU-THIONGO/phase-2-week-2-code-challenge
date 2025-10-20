@@ -53,3 +53,25 @@
   cursor: pointer;
   padding: 5px 9px;
 }
+.your-bot-army {
+  background-color: #121420;
+  color: white;
+  padding: 20px;
+  border-radius: 12px;
+  margin: 20px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.4);
+}
+
+.army-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+}
+
+.empty-msg {
+  text-align: center;
+  font-style: italic;
+  color: #aaa;
+}
+
