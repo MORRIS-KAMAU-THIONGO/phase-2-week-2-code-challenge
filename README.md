@@ -1,5 +1,5 @@
 # Your Bot App
-The code is a code compilation for an make shift limited AI bot with limited functions 
+The code is a code compilation for a make shift limited AI bot with limited functions 
 
 # Languages used 
 1. Java Script
