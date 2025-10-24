@@ -10,7 +10,6 @@ function YourBotArmy({ army, onRelease, onDelete }) {
           <div key={bot.id} className="army-bot">
             <BotCard bot={bot} onClick={onRelease} />
             <button className="remove-btn" onClick={() => onRelease(bot)}>Remove from Army</button>
-            <button className="delete-btn" onClick={() => onDelete(bot)}>X</button>
           </div>
         ))}
       </div>
