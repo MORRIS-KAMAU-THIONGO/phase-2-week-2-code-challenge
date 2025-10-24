@@ -83,6 +83,22 @@ h1 {
   background-color: darkred;
 }
 
+.remove-btn {
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  margin-top: 10px;
+  transition: background-color 0.3s;
+}
+
+.remove-btn:hover {
+  background-color: #45a049;
+}
+
 @media (max-width: 768px) {
   .container {
     flex-direction: column;
