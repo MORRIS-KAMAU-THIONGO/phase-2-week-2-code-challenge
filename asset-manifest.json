@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/bot-battlr/static/css/main.1eaac567.css",
+    "main.js": "/bot-battlr/static/js/main.83f7ce60.js",
+    "static/js/453.b60010c7.chunk.js": "/bot-battlr/static/js/453.b60010c7.chunk.js",
+    "index.html": "/bot-battlr/index.html",
+    "main.1eaac567.css.map": "/bot-battlr/static/css/main.1eaac567.css.map",
+    "main.83f7ce60.js.map": "/bot-battlr/static/js/main.83f7ce60.js.map",
+    "453.b60010c7.chunk.js.map": "/bot-battlr/static/js/453.b60010c7.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.1eaac567.css",
+    "static/js/main.83f7ce60.js"
+  ]
+}
